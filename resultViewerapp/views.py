@@ -35,7 +35,7 @@ def result(request):
         file=read_csv(request,csv_path)
 
         if file is None:
-            return render(request,'index.html')
+            return render(request,'index.html')  # This condition is wrriten to show the error messages on index page
         
         seat_no=int(request.POST['seat_no'])
         mother_name=request.POST['mother_name']
