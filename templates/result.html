@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table with Text</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            animation: fadeIn 0.6s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h1 {
+            text-align: center;
+            color: #667eea;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 40px;
+            overflow: hidden;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        th, td {
+            padding: 18px;
+            text-align: left;
+        }
+
+        th {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 14px;
+        }
+
+        td {
+            background-color: white;
+            border-bottom: 1px solid #f0f0f0;
+            transition: all 0.3s ease;
+        }
+
+        tr:hover td {
+            background-color: #f8f9ff;
+            transform: scale(1.02);
+            box-shadow: 0 4px 8px rgba(102, 126, 234, 0.1);
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        .text-section {
+            margin-bottom: 20px;
+        }
+
+        .text-section p {
+            margin: 8px 0;
+            font-size: 18px;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    
+    <div class="container">
+
+        <div class="text-section">
+            <p>Name : {{ name }}</p>
+            <p>Mother Name : {{ mother_name }}</p>
+            <p>Seat No : {{ seat_number }}</p>
+    </div>
+
+        <h1>✨ SSC Result✨</h1>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Subject Name</th>
+                    <th>Marks Obtained</th>
+                    <th>Total marks</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for row in result.itertuples %}
+                <tr>
+                    <td>{{ row.Index }}</td>
+                    <td>{{ row.Marks_Obtained }}</td>
+                    <td>{{ total_marks }}</td>
+                </tr>
+                {% endfor %}
+             
+            </tbody>
+        </table>
+
+        <div class="text-section">
+            <p>Percentage : {{ percentage }}%</p>
+            <p>Result : {{ Result }}</p>
+        </div>
+    </div>
+</body>
+</html>

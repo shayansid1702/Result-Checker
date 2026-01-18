@@ -1,0 +1,11 @@
+student_name,seat_number,mother_name,maths_marks,science_marks,english_marks,history_marks,computer_marks,total_marks,result,percentage,Total_marks
+Aarav Sharma,101,Suman Sharma,78,82,75,70,85,500,Pass,78.0,100
+Neha Verma,102,Rekha Verma,65,72,68,60,70,500,Pass,67.0,100
+Rahul Singh,103,Pooja Singh,45,38,50,42,40,500,Fail,43.0,100
+Ananya Patel,104,Meena Patel,88,90,85,80,92,500,Pass,87.0,100
+Rohan Kumar,105,Savita Kumar,55,60,58,62,65,500,Pass,60.0,100
+Priya Mehta,106,Kavita Mehta,35,40,38,30,42,500,Fail,37.0,100
+Kunal Joshi,107,Sunita Joshi,72,75,70,68,74,500,Pass,71.8,100
+Sneha Iyer,108,Lakshmi Iyer,90,92,88,85,91,500,Pass,89.2,100
+Amit Das,109,Rina Das,48,52,45,50,55,500,Pass,50.0,100
+Pooja Nair,110,Anitha Nair,66,70,72,68,75,500,Pass,70.2,100
