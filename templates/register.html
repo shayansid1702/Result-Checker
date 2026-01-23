@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+</head>
+<body>
+    <form method="POST" action="result">
+      {% csrf_token %}
+      <div class="form-group">
+        <input type="text" name="seat_no" placeholder="Seat No" required>
+      </div>
+      <div class="form-group">
+        <input type="text" name="mother_name" placeholder="Mother Name" required>
+      </div>
+      <button type="submit">Submit</button>
+    </form>
+    
+</body>
+</html>

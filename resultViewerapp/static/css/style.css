@@ -1,0 +1,209 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: #fafafa;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      padding-top:80px ;
+    }
+
+    .container {
+            max-width: 900px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            animation: fadeIn 0.6s ease-in;
+        }
+      
+      .container1 {
+      width: 100%;
+      max-width: 360px;
+    }
+
+
+    @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    
+    h1 {
+      text-align: center;
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: #0a0a0a;
+      margin-bottom: 2rem;
+    }
+
+    .form-group {
+      margin-bottom: 1rem;
+    }
+
+    input {
+      width: 100%;
+      height: 40px;
+      padding: 0 12px;
+      font-size: 1rem;
+      border: 1px solid #e5e5e5;
+      border-radius: 6px;
+      background-color: #fff;
+      outline: none;
+    }
+
+    input:focus {
+      border-color: #0a0a0a;
+      box-shadow: 0 0 0 2px rgba(10, 10, 10, 0.1);
+    }
+
+    input::placeholder {
+      color: #a3a3a3;
+    }
+
+    button {
+      width: 100%;
+      height: 40px;
+      background-color: #0a0a0a;
+      color: #fafafa;
+      font-size: 0.875rem;
+      font-weight: 500;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+
+    button:hover {
+      background-color: #262626;
+    }
+    .error-box {
+            background-color: #fee;
+            border: 2px solid #f44336;
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 30px;
+            box-shadow: 0 4px 15px rgba(244, 67, 54, 0.2);
+    }
+
+    .error-box h3 {
+            color: #d32f2f;
+            margin-bottom: 10px;
+            font-size: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+    }
+
+    .error-box p {
+            color: #c62828;
+            margin: 5px 0;
+            font-size: 16px;
+    }
+
+    .error-icon {
+            font-size: 24px;
+    }
+
+  .site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 64px;
+    background-color: #0a0a0a;   /* HEADER COLOR */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 24px;
+    z-index: 1000;
+  }
+  .site-header img {
+    height: 50px;
+    width: auto;
+  }
+
+  .header-right a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.header-right a:hover {
+  text-decoration: underline;
+}
+
+.register-btn {
+  background-color: #ffffff;
+  color: #0a0a0a !important;
+  padding: 6px 14px;
+  border-radius: 6px;
+}
+
+.register-btn:hover {
+  background-color: #e5e5e5;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 40px;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+th, td {
+    padding: 18px;
+    text-align: left;
+}
+
+th {
+background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+color: white;
+font-weight: 600;
+text-transform: uppercase;
+letter-spacing: 1px;
+font-size: 14px;
+}
+
+td {
+    background-color: white;
+    border-bottom: 1px solid #f0f0f0;
+    transition: all 0.3s ease;
+        }
+
+tr:hover td {
+    background-color: #f8f9ff;
+    transform: scale(1.02);
+    box-shadow: 0 4px 8px rgba(102, 126, 234, 0.1);
+}
+
+tr:last-child td {
+    border-bottom: none;
+    }
+
+.text-section {
+    margin-bottom: 20px;
+    }
+
+.text-section p {
+    margin: 8px 0;
+    font-size: 18px;
+    color: #333;
+        }

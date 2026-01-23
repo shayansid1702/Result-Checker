@@ -42,15 +42,12 @@ def result(request):
 
         student=file.loc[
             (file['seat_number']==seat_no) & (file['mother_name']==mother_name)
-            
         ]
 
         if student.empty:
             messages.info(request,'No such record found')
             return render(request,'index.html')
         
-        # name=student["student_name"]
-
         subjects=student[["maths_marks",
         "science_marks",
         "english_marks",
