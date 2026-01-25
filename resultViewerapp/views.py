@@ -19,9 +19,7 @@ def read_csv(request,csv_path):
         messages.info(request,'An error occurred while reading the CSV file.')
         return None
     
-    excepted_columns={'student_name', 'seat_number', 'mother_name', 'maths_marks',
-       'science_marks', 'english_marks', 'history_marks', 'computer_marks',
-       'total_marks', 'result', 'percentage', 'Total_marks'}
+    excepted_columns={'seatno','student_name','mother_name','Maths1_external_marks','Maths1_internal_marks','Maths1_total','BEE_external_marks','BEE_internal_marks','BEE_total','Mechanics_external_marks','Mechanics_internal_marks','Mechanics_total','Physics1_external_marks','Physics1_internal_marks','Physics1_total','Chemistry1_external_marks','Chemistry1_internal_marks','Chemistry1_total','Total_marks_obtained','Total_marks','percentage','Result'}
     
     if not excepted_columns.issubset(file.columns):
         messages.info(request,"Wrong CSV file format")
@@ -31,7 +29,7 @@ def read_csv(request,csv_path):
 
 def result(request):
     if request.method == 'POST':
-        csv_path="students.csv"
+        csv_path="result.csv"
         file=read_csv(request,csv_path)
 
         if file is None:
@@ -41,21 +39,22 @@ def result(request):
         mother_name=request.POST['mother_name']
 
         student=file.loc[
-            (file['seat_number']==seat_no) & (file['mother_name']==mother_name)
+            (file['seatno']==seat_no) & (file['mother_name']==mother_name)
         ]
 
         if student.empty:
             messages.info(request,'No such record found')
             return render(request,'index.html')
         
-        subjects=student[["maths_marks",
-        "science_marks",
-        "english_marks",
-        "history_marks",
-        "computer_marks"]]
+        subjects=student[["Maths1_total",
+        "BEE_total",
+        "Mechanics_total",
+        "Physics1_total",
+        "Chemistry1_total",
+        ]]
 
         result=subjects.T
-        result.index=result.index.str.replace('_marks','').str.capitalize()
+        result.index=result.index.str.replace('_total','').str.capitalize()
         result.columns=['Marks_Obtained']
         result.index.name='Subject'
 
@@ -66,5 +65,5 @@ def result(request):
                                             "mother_name":mother_name,
                                             "seat_number":seat_no,
                                             "percentage" : student["percentage"].iloc[0],
-                                            "Result": student["result"].iloc[0],
+                                            "Result": student["Result"].iloc[0],
                                             "total_marks": student["Total_marks"].iloc[0],})

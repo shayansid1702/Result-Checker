@@ -1,0 +1,11 @@
+seatno,student_name,mother_name,Maths1_external_marks,Maths1_internal_marks,Maths1_total,BEE_external_marks,BEE_internal_marks,BEE_total,Mechanics_external_marks,Mechanics_internal_marks,Mechanics_total,Physics1_external_marks,Physics1_internal_marks,Physics1_total,Chemistry1_external_marks,Chemistry1_internal_marks,Chemistry1_total,Total_marks_obtained,Total_marks,percentage,Result
+101,Rahul Amit Sharma Rekha Sharma,Rekha Sharma,65,15,80,70,16,86,60,14,74,55,13,68,58,15,73,381,500,76.2,Pass
+102,Ankit Rajesh Verma Sunita Verma,Sunita Verma,72,18,90,68,15,83,66,16,82,60,14,74,62,16,78,407,500,81.4,Pass
+103,Priya Suresh Patil Lata Patil,Lata Patil,58,14,72,62,14,76,55,13,68,57,12,69,60,14,74,359,500,71.8,Pass
+104,Neha Mahesh Singh Kavita Singh,Kavita Singh,75,19,94,73,18,91,70,17,87,68,16,84,65,17,82,438,500,87.6,Pass
+105,Aman Rakesh Gupta Pooja Gupta,Pooja Gupta,60,15,75,64,15,79,58,14,72,55,13,68,59,15,74,368,500,73.6,Pass
+106,Sneha Vinod Kulkarni Meena Kulkarni,Meena Kulkarni,68,16,84,70,17,87,65,15,80,62,14,76,64,16,80,407,500,81.4,Pass
+107,Rohit Sanjay Deshmukh Anjali Deshmukh,Anjali Deshmukh,55,13,68,58,14,72,52,12,64,50,11,61,54,13,67,332,500,66.4,Pass
+108,Pooja Nitin Joshi Seema Joshi,Seema Joshi,74,18,92,72,17,89,69,16,85,66,15,81,68,17,85,432,500,86.4,Pass
+109,Karan Deepak Mehta Nisha Mehta,Nisha Mehta,62,15,77,65,16,81,60,14,74,58,13,71,61,15,76,379,500,75.8,Pass
+110,Aditi Prakash Rao Shobha Rao,Shobha Rao,70,17,87,68,16,84,66,15,81,64,14,78,67,16,83,413,500,82.6,Pass
