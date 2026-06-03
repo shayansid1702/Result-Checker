@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 student_name,seat_number,mother_name,maths_marks,science_marks,english_marks,history_marks,computer_marks,total_marks,result,percentage,Total_marks
 Aarav Sharma,101,Suman Sharma,78,82,75,70,85,500,Pass,78.0,100
 Neha Verma,102,Rekha Verma,65,72,68,60,70,500,Pass,67.0,100
@@ -9,3 +10,11 @@ Kunal Joshi,107,Sunita Joshi,72,75,70,68,74,500,Pass,71.8,100
 Sneha Iyer,108,Lakshmi Iyer,90,92,88,85,91,500,Pass,89.2,100
 Amit Das,109,Rina Das,48,52,45,50,55,500,Pass,50.0,100
 Pooja Nair,110,Anitha Nair,66,70,72,68,75,500,Pass,70.2,100
+=======
+Seat No,Name of Student,Mother Name
+5295001,Savi Shravan Mehta,Rekha Mehta
+5295002,Addagala Sahil Manohar,Sunita
+5295003,Ambekar Riya Prabhakar,Lata
+5295004,Babar Khush Pravin Yash,Pooja
+5295005,Bhupendaa Hadeed Ahmed,Asma
+>>>>>>> 590f371 (change the columns name and functionalities)

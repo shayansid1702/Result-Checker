@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 seatno,student_name,mother_name,Maths1_external_marks,Maths1_internal_marks,Maths1_total,BEE_external_marks,BEE_internal_marks,BEE_total,Mechanics_external_marks,Mechanics_internal_marks,Mechanics_total,Physics1_external_marks,Physics1_internal_marks,Physics1_total,Chemistry1_external_marks,Chemistry1_internal_marks,Chemistry1_total,Total_marks_obtained,Total_marks,percentage,Result
 101,Rahul Amit Sharma Rekha Sharma,Rekha Sharma,65,15,80,70,16,86,60,14,74,55,13,68,58,15,73,381,500,76.2,Pass
 102,Ankit Rajesh Verma Sunita Verma,Sunita Verma,72,18,90,68,15,83,66,16,82,60,14,74,62,16,78,407,500,81.4,Pass
@@ -9,3 +10,11 @@ seatno,student_name,mother_name,Maths1_external_marks,Maths1_internal_marks,Math
 108,Pooja Nitin Joshi Seema Joshi,Seema Joshi,74,18,92,72,17,89,69,16,85,66,15,81,68,17,85,432,500,86.4,Pass
 109,Karan Deepak Mehta Nisha Mehta,Nisha Mehta,62,15,77,65,16,81,60,14,74,58,13,71,61,15,76,379,500,75.8,Pass
 110,Aditi Prakash Rao Shobha Rao,Shobha Rao,70,17,87,68,16,84,66,15,81,64,14,78,67,16,83,413,500,82.6,Pass
+=======
+Seat No,Name of Student,Mother Name,Computer Networks — IA,Computer Networks — ESE,Computer Networks — Total,Computer Networks — Grade,Web Computing — IA,Web Computing — ESE,Web Computing — Total,Web Computing — Grade,Artificial Intelligence — IA,Artificial Intelligence — ESE,Artificial Intelligence — Total,Artificial Intelligence — Grade,Data Warehousing & Mining — IA,Data Warehousing & Mining — ESE,Data Warehousing & Mining — Total,Data Warehousing & Mining — Grade,Statistics for Artificial Intelligence — IA,Statistics for Artificial Intelligence — ESE,Statistics for Artificial Intelligence — Total,Statistics for Artificial Intelligence — Grade,Web Computing and Networks Lab — IA,Web Computing and Networks Lab — ESE,Web Computing and Networks Lab — Total,Web Computing and Networks Lab — Grade,Artificial Intelligence Lab — IA,Artificial Intelligence Lab — ESE,Artificial Intelligence Lab — Total,Artificial Intelligence Lab — Grade,Data Warehousing & Mining Lab — IA,Data Warehousing & Mining Lab — ESE,Data Warehousing & Mining Lab — Total,Data Warehousing & Mining Lab — Grade,Mini Project 2-A — Total,Mini Project 2-A — Grade,Mini Project 2-B — Total,Mini Project 2-B — Grade,Total,SGPA(%),Result
+5295001,Savi Shravan Mehta,Rekha Mehta,14,70,84,O,16,51,67,B,14,69,83,O,18,55,73,A+,22,69,91,O,19,55,74,A+,21,55,76,A+,19,48,67,B,22,O,22,O,635,7.65,P
+5295002,Addagala Sahil Manohar,Sunita,12,49,61,C,0,43,43,F,16,57,73,A+,0,49,49,F,0,57,57,B,22,67,89,O,21,55,76,A+,15,55,70,A+,21,O,21,O,539,6.41,F
+5295003,Ambekar Riya Prabhakar,Lata,21,53,74,A+,0,37,37,F,22,54,76,A+,16,44,60,B,0,57,57,B,22,69,91,O,22,58,80,O,17,46,63,B,22,O,22,O,544,6.82,P
+5295004,Babar Khush Pravin Yash,Pooja,0,52,52,C,15,26,41,F,0,19,19,F,0,20,20,F,0,22,22,F,0,17,17,F,0,21,21,F,0,21,21,F,0,F,0,F,213,MA,F
+5295005,Bhupendaa Hadeed Ahmed,Asma,4,49,53,C,2,51,53,C,1,88,89,O,2,54,56,B,0,15,15,F,2,17,19,F,0,21,21,F,0,24,24,F,22,O,22,O,374,6.82,F
+>>>>>>> 590f371 (change the columns name and functionalities)

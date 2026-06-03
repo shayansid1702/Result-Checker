@@ -9,21 +9,33 @@
 </head>
 <body>
 
+<<<<<<< HEAD
     
+=======
+>>>>>>> 590f371 (change the columns name and functionalities)
     <div class="container">
 
         <div class="text-section">
             <p>Name : {{ name }}</p>
             <p>Mother Name : {{ mother_name }}</p>
+<<<<<<< HEAD
             <p>Seat No : {{ seat_number }}</p>
     </div>
 
         <h1>✨ SSC Result✨</h1>
         
+=======
+            <p>Seat No : {{ seat_no }}</p>
+        </div>
+
+        <h1>✨ AI & DS Semester V Result ✨</h1>
+
+>>>>>>> 590f371 (change the columns name and functionalities)
         <table>
             <thead>
                 <tr>
                     <th>Subject Name</th>
+<<<<<<< HEAD
                     <th>Marks Obtained</th>
                     <th>Total marks</th>
                 </tr>
@@ -37,13 +49,41 @@
                 </tr>
                 {% endfor %}
              
+=======
+                    <th>IA</th>
+                    <th>ESE</th>
+                    <th>Total</th>
+                    <th>Grade</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for row in subject_rows %}
+                <tr>
+                    <td>{{ row.subject }}</td>
+                    <td>{{ row.ia }}</td>
+                    <td>{{ row.ese }}</td>
+                    <td>{{ row.total }}</td>
+                    <td>{{ row.grade }}</td>
+                </tr>
+                {% endfor %}
+>>>>>>> 590f371 (change the columns name and functionalities)
             </tbody>
         </table>
 
         <div class="text-section">
+<<<<<<< HEAD
             <p>Percentage : {{ percentage }}%</p>
             <p>Result : {{ Result }}</p>
         </div>
     </div>
 </body>
 </html>
+=======
+            <p>Total Marks : {{ total }}</p>
+            <p>SGPA(%) : {{ sgpa }}</p>
+            <p>Result : <strong>{{ result_status }}</strong></p>
+        </div>
+    </div>
+</body>
+</html>
+>>>>>>> 590f371 (change the columns name and functionalities)
